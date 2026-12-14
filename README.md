@@ -1,56 +1,41 @@
-# Welcome to your Expo app 👋
+# FinançasPro
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicação móvel de finanças pessoais desenvolvida com Expo e React Native. Permite registar receitas e despesas, acompanhar o saldo e consultar os movimentos por período e categoria.
 
-## Get started
+Repositório: [davidjulioiala-ctrl/Finan-as-Pro](https://github.com/davidjulioiala-ctrl/Finan-as-Pro)
 
-1. Install dependencies
+## Funcionalidades
 
-   ```bash
-   npm install
-   ```
+- Registo de receitas e despesas com descrição, valor, categoria e data.
+- Pedido do nome na primeira utilização e saudação personalizada.
+- Armazenamento local dos movimentos para utilização sem ligação à Internet.
+- Cálculo automático do total de receitas, do total de despesas e do saldo restante.
+- Histórico organizado por mês, com totais de entradas, saídas e saldo mensal.
+- Pesquisa por descrição, categoria ou tipo de movimento.
+- Filtros por receitas ou despesas, categoria e intervalo de datas.
+- Gráfico de despesas por categoria, actualizado de acordo com os filtros.
+- Destaques para o mês com maior despesa e o mês com maior receita.
+- Calendário para escolher datas, apresentadas no formato DD/MM/AAAA.
 
-2. Start the app
+## Tecnologias
 
-   ```bash
-   npx expo start
-   ```
+- Expo SDK 58
+- React Native 0.88
+- TypeScript
+- Expo Router
+- AsyncStorage
+- React Native SVG
 
-In the output, you'll find options to open the app in a
+## Requisitos
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- Node.js e npm instalados.
+- Expo Go num dispositivo móvel, caso pretenda testar a aplicação no telemóvel.
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## Instalação
 
-## Get a fresh project
-
-When you're ready, run:
+Clone o repositório e instale as dependências:
 
 ```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+git clone https://github.com/davidjulioiala-ctrl/Finan-as-Pro.git
+cd Finan-as-Pro
+npm install
